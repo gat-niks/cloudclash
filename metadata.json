@@ -1,0 +1,5 @@
+{
+  "name": "CloudCash",
+  "description": "Mobile aviator-style game for passive income and active earning.",
+  "requestFramePermissions": ["notifications"]
+}
